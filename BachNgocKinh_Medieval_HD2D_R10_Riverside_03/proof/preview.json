@@ -1,0 +1,667 @@
+{
+  "samples": {
+    "T_Roof_Terracotta": {
+      "solid": 16384,
+      "lo": 36,
+      "hi": 119,
+      "halo": 0
+    },
+    "T_Roof_Slate": {
+      "solid": 16384,
+      "lo": 52,
+      "hi": 118,
+      "halo": 0
+    },
+    "T_Wall_Stone": {
+      "solid": 16384,
+      "lo": 50,
+      "hi": 184,
+      "halo": 0
+    },
+    "T_Wall_PlasterTimber": {
+      "solid": 16384,
+      "lo": 22,
+      "hi": 216,
+      "halo": 0
+    },
+    "T_Ground_Cobble": {
+      "solid": 65536,
+      "lo": 63,
+      "hi": 190,
+      "halo": 0
+    },
+    "T_Ground_Meadow": {
+      "solid": 65536,
+      "lo": 67,
+      "hi": 148,
+      "halo": 0
+    },
+    "T_Ground_Dirt": {
+      "solid": 16384,
+      "lo": 90,
+      "hi": 127,
+      "halo": 0
+    },
+    "S_Grass_01_Tuft": {
+      "solid": 1396,
+      "lo": 11,
+      "hi": 204,
+      "halo": 0
+    },
+    "S_Grass_02_Daisy": {
+      "solid": 1354,
+      "lo": 9,
+      "hi": 233,
+      "halo": 0
+    },
+    "S_Grass_03_Buttercup": {
+      "solid": 1344,
+      "lo": 19,
+      "hi": 210,
+      "halo": 0
+    },
+    "S_Grass_04_FernBush": {
+      "solid": 1583,
+      "lo": 16,
+      "hi": 194,
+      "halo": 0
+    },
+    "S_Grass_05_Bluebell": {
+      "solid": 1289,
+      "lo": 22,
+      "hi": 183,
+      "halo": 0
+    },
+    "S_Grass_06_ApricotClover": {
+      "solid": 1461,
+      "lo": 21,
+      "hi": 188,
+      "halo": 0
+    },
+    "S_GrassFlower_Atlas": {
+      "solid": 8427,
+      "lo": 9,
+      "hi": 233,
+      "halo": 0
+    },
+    "T_Tree_Bark": {
+      "solid": 4096,
+      "lo": 28,
+      "hi": 110,
+      "halo": 0
+    },
+    "S_Puff_Oak": {
+      "solid": 1979,
+      "lo": 32,
+      "hi": 232,
+      "halo": 0
+    },
+    "S_Puff_Hornbeam": {
+      "solid": 2009,
+      "lo": 36,
+      "hi": 237,
+      "halo": 0
+    },
+    "S_Puff_Willow": {
+      "solid": 1934,
+      "lo": 32,
+      "hi": 232,
+      "halo": 0
+    },
+    "S_Puff_Hazel": {
+      "solid": 1710,
+      "lo": 32,
+      "hi": 232,
+      "halo": 0
+    },
+    "S_Puff_Autumn": {
+      "solid": 1979,
+      "lo": 22,
+      "hi": 226,
+      "halo": 0
+    },
+    "S_Puff_GoldBirch": {
+      "solid": 2009,
+      "lo": 42,
+      "hi": 240,
+      "halo": 0
+    },
+    "S_Puff_Pine": {
+      "solid": 1934,
+      "lo": 33,
+      "hi": 196,
+      "halo": 0
+    },
+    "T_Rock_Bedrock": {
+      "solid": 4096,
+      "lo": 40,
+      "hi": 181,
+      "halo": 0
+    },
+    "T_Rock_SplitShale": {
+      "solid": 4096,
+      "lo": 31,
+      "hi": 179,
+      "halo": 0
+    },
+    "T_Rock_MossCap": {
+      "solid": 4096,
+      "lo": 64,
+      "hi": 196,
+      "halo": 0
+    },
+    "T_Stair_WornFlags": {
+      "solid": 4096,
+      "lo": 88,
+      "hi": 200,
+      "halo": 0
+    },
+    "S_Decal_Lichen": {
+      "solid": 647,
+      "lo": 37,
+      "hi": 204,
+      "halo": 0
+    },
+    "S_Decal_Garland": {
+      "solid": 1370,
+      "lo": 34,
+      "hi": 212,
+      "halo": 0
+    },
+    "S_Decal_Fernlet": {
+      "solid": 707,
+      "lo": 46,
+      "hi": 152,
+      "halo": 0
+    }
+  },
+  "masonry": {
+    "corners": 28,
+    "coping": 334,
+    "slabs": 171,
+    "fernAnchors": 16,
+    "wetStones": 177
+  },
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "device": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "sizes": {
+    "T_Roof_Terracotta": [
+      128,
+      128
+    ],
+    "T_Roof_Slate": [
+      128,
+      128
+    ],
+    "T_Wall_Stone": [
+      128,
+      128
+    ],
+    "T_Wall_PlasterTimber": [
+      128,
+      128
+    ],
+    "T_Ground_Cobble": [
+      256,
+      256
+    ],
+    "T_Ground_Meadow": [
+      256,
+      256
+    ],
+    "T_Ground_Dirt": [
+      128,
+      128
+    ],
+    "S_Grass_01_Tuft": [
+      64,
+      48
+    ],
+    "S_Grass_02_Daisy": [
+      64,
+      48
+    ],
+    "S_Grass_03_Buttercup": [
+      64,
+      48
+    ],
+    "S_Grass_04_FernBush": [
+      64,
+      48
+    ],
+    "S_Grass_05_Bluebell": [
+      64,
+      48
+    ],
+    "S_Grass_06_ApricotClover": [
+      64,
+      48
+    ],
+    "S_GrassFlower_Atlas": [
+      192,
+      96
+    ],
+    "T_Tree_Bark": [
+      64,
+      64
+    ],
+    "S_Puff_Oak": [
+      64,
+      64
+    ],
+    "S_Puff_Hornbeam": [
+      64,
+      64
+    ],
+    "S_Puff_Willow": [
+      64,
+      64
+    ],
+    "S_Puff_Hazel": [
+      64,
+      64
+    ],
+    "S_Puff_Autumn": [
+      64,
+      64
+    ],
+    "S_Puff_GoldBirch": [
+      64,
+      64
+    ],
+    "S_Puff_Pine": [
+      64,
+      64
+    ],
+    "T_Rock_Bedrock": [
+      64,
+      64
+    ],
+    "T_Rock_SplitShale": [
+      64,
+      64
+    ],
+    "T_Rock_MossCap": [
+      64,
+      64
+    ],
+    "T_Stair_WornFlags": [
+      64,
+      64
+    ],
+    "S_Decal_Lichen": [
+      64,
+      64
+    ],
+    "S_Decal_Garland": [
+      64,
+      64
+    ],
+    "S_Decal_Fernlet": [
+      64,
+      64
+    ]
+  },
+  "unmapped": [],
+  "invalidFilters": [],
+  "nonMatte": [],
+  "heroes": [
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ]
+  ],
+  "flora": {
+    "trees": {
+      "autumnMaple": 26,
+      "oak": 85,
+      "goldBirch": 23,
+      "alpinePine": 158
+    },
+    "near": [
+      [
+        "autumnMaple",
+        -17.9,
+        7.9,
+        4.6
+      ],
+      [
+        "oak",
+        17.9,
+        7.9,
+        4.6
+      ],
+      [
+        "autumnMaple",
+        -19.3,
+        -12.3,
+        6.6
+      ],
+      [
+        "goldBirch",
+        19.3,
+        -12.3,
+        6.4
+      ],
+      [
+        "oak",
+        -8.9,
+        -20.1,
+        6.8
+      ],
+      [
+        "autumnMaple",
+        8.9,
+        -20.1,
+        6.8
+      ],
+      [
+        "alpinePine",
+        -19.7,
+        -5.1,
+        7
+      ],
+      [
+        "alpinePine",
+        19.7,
+        -5.1,
+        7
+      ],
+      [
+        "goldBirch",
+        19.9,
+        8.1,
+        6.2
+      ],
+      [
+        "alpinePine",
+        -19.9,
+        8.1,
+        6.4
+      ],
+      [
+        "autumnMaple",
+        6.1,
+        9.27,
+        3.4
+      ],
+      [
+        "goldBirch",
+        15.2,
+        8.200000000000001,
+        5
+      ],
+      [
+        "oak",
+        -6.38,
+        -9.33,
+        1.55
+      ],
+      [
+        "oak",
+        -10.95,
+        -9.424,
+        1.52
+      ],
+      [
+        "oak",
+        -17.700000000000003,
+        -2.2,
+        4.32
+      ],
+      [
+        "autumnMaple",
+        -18.200000000000003,
+        -4.99,
+        5.2
+      ],
+      [
+        "goldBirch",
+        6.38,
+        -9.33,
+        1.55
+      ],
+      [
+        "goldBirch",
+        10.95,
+        -9.424,
+        1.52
+      ],
+      [
+        "goldBirch",
+        17.700000000000003,
+        -2.2,
+        4.32
+      ],
+      [
+        "oak",
+        18.200000000000003,
+        -4.99,
+        5.2
+      ]
+    ],
+    "herbs": [
+      1441,
+      328,
+      322,
+      1381,
+      354,
+      377
+    ],
+    "gardens": [
+      1297,
+      228,
+      258,
+      664,
+      300,
+      343
+    ],
+    "rockShelves": 1387,
+    "extraBlooms": 90,
+    "meadow": {
+      "master": "c0fcd0dfb8ab1c3abd6321e77bfdb90cdac960151c1f62eb9377b60940118138",
+      "trees": {
+        "Hornbeam": 46,
+        "Birch": 21,
+        "Aspen": 23,
+        "Orchard oak": 25,
+        "Fir": 158,
+        "Windswept": 19
+      },
+      "sprays": 148425,
+      "hedges": 411,
+      "stone": {
+        "Stone1": 30,
+        "Stone0": 27,
+        "Stone3": 41,
+        "Stone5": 26,
+        "Stone2": 35,
+        "Stone4": 30,
+        "Near3": 10,
+        "Near1": 15,
+        "Great5": 7,
+        "Great0": 9,
+        "Great1": 9,
+        "Near4": 19,
+        "Great2": 7,
+        "Great4": 3,
+        "Near0": 17,
+        "Near2": 15,
+        "Near5": 13,
+        "Great3": 4
+      },
+      "grass": 15737,
+      "blades": 106891,
+      "flowers": 1451,
+      "field": [
+        2496,
+        2496
+      ],
+      "treeVariants": 52,
+      "hedgeVariants": 16,
+      "wideGrass": 2618,
+      "lowGrass": 3414,
+      "waterContacts": 66041
+    },
+    "waterFlowers": 19
+  },
+  "botanicalMeshes": 11,
+  "gardenBatches": 6,
+  "layers": [
+    "01. Terraces",
+    "02. Stairs",
+    "03. Piers",
+    "04. Bridges",
+    "05. Lamps",
+    "06. Landmarks",
+    "07. Houses",
+    "08. Street life",
+    "09. Trees",
+    "10. Grass and flowers",
+    "11. Riverbanks",
+    "12. Distant woods",
+    "13. Paving",
+    "14. River and falls"
+  ],
+  "fixtures": [
+    [
+      -6.1,
+      2.64,
+      1.05,
+      4.2
+    ],
+    [
+      6.1,
+      2.64,
+      1.05,
+      4.2
+    ],
+    [
+      -12.3,
+      2.64,
+      -0.75,
+      7.2
+    ],
+    [
+      -12.3,
+      5.11,
+      -8.84,
+      7.2
+    ],
+    [
+      -6.7,
+      6.44,
+      -14.11,
+      4.2
+    ],
+    [
+      -7.96,
+      2.01,
+      -3.270000000000001,
+      2.8
+    ],
+    [
+      8.059999999999999,
+      2.01,
+      -3.270000000000001,
+      2.8
+    ],
+    [
+      -15.979999999999999,
+      2.01,
+      2.31,
+      4.6
+    ]
+  ],
+  "viewLights": [
+    {
+      "time": 0,
+      "sun": 3.43,
+      "sky": 2.24,
+      "near": 46,
+      "lamps": [
+        0.25,
+        0.248,
+        0.429,
+        0.429,
+        0.247,
+        0.162,
+        0.169,
+        0.273
+      ]
+    },
+    {
+      "time": 1,
+      "sun": 1.93,
+      "sky": 0.8599999999999999,
+      "near": 46,
+      "lamps": [
+        3.771,
+        3.743,
+        6.474,
+        6.474,
+        3.726,
+        2.448,
+        2.547,
+        4.118
+      ]
+    },
+    {
+      "time": 2,
+      "sun": 1.15,
+      "sky": 0.58,
+      "near": 46,
+      "lamps": [
+        4.162,
+        4.131,
+        7.146,
+        7.146,
+        4.112,
+        2.702,
+        2.811,
+        4.545
+      ]
+    }
+  ],
+  "gl": 0,
+  "boot": {
+    "title": "Bạch Ngọc Kinh · Đền thờ · R10.3 · Tán cây và đồng cỏ",
+    "wait": "0",
+    "ms": 5970.89999999851
+  },
+  "browser": "Chrome/159.0.8154.113",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "sha256": "ae702b702f572642ca759282309eb07e0b90b01021301f4592b76af46f0f3853",
+  "coverage": {
+    "sampled": 764,
+    "measured": 764,
+    "directObscured": 244,
+    "fullyObscured": 140,
+    "recoveredByFade": 243,
+    "hidden": [
+      {
+        "x": 13,
+        "z": 1,
+        "y": 0,
+        "total": 7019,
+        "direct": 3313,
+        "faded": 0,
+        "shown": 0.472,
+        "withoutResidents": 1
+      }
+    ],
+    "gl": 0
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "logErrors": [],
+  "warnings": [],
+  "external": []
+}

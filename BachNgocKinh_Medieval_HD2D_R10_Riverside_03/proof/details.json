@@ -1,0 +1,142 @@
+{
+ "uniqueFrames": 4,
+ "frames": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   0,
+   1,
+   2,
+   3
+  ]
+ ],
+ "outOfPhase": 58,
+ "movingSparks": 6,
+ "casts": [
+  {
+   "frame": 0,
+   "flip": false,
+   "hits": 0,
+   "drop": 2.597933292388916,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 0.00012639909635317668
+  },
+  {
+   "frame": 1,
+   "flip": false,
+   "hits": 0,
+   "drop": 1.8297181725502014,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 7.11590510112696e-05
+  },
+  {
+   "frame": 2,
+   "flip": false,
+   "hits": 0,
+   "drop": 2.647774338722229,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 9.282533559594214e-05
+  },
+  {
+   "frame": 3,
+   "flip": false,
+   "hits": 0,
+   "drop": 2.5212990045547485,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 9.0243434247275e-05
+  },
+  {
+   "frame": 4,
+   "flip": false,
+   "hits": 0,
+   "drop": 2.522554039955139,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 3.299869900813026e-05
+  },
+  {
+   "frame": 5,
+   "flip": false,
+   "hits": 0,
+   "drop": 2.5219266414642334,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 7.63274314730097e-05
+  },
+  {
+   "frame": 0,
+   "flip": true,
+   "hits": 0,
+   "drop": 2.621456027030945,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 3.7726506799477484e-05
+  },
+  {
+   "frame": 1,
+   "flip": true,
+   "hits": 0,
+   "drop": 1.8638441562652588,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 5.764609430697135e-05
+  },
+  {
+   "frame": 2,
+   "flip": true,
+   "hits": 0,
+   "drop": 2.6657917499542236,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 0.00011222908509651286
+  },
+  {
+   "frame": 3,
+   "flip": true,
+   "hits": 0,
+   "drop": 2.5480271577835083,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 3.224627212798694e-05
+  },
+  {
+   "frame": 4,
+   "flip": true,
+   "hits": 0,
+   "drop": 2.5467957258224487,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 8.947027978061526e-05
+  },
+  {
+   "frame": 5,
+   "flip": true,
+   "hits": 0,
+   "drop": 2.5474116802215576,
+   "clearance": 0.38000011444091797,
+   "vertical": true,
+   "attached": true,
+   "tipErrorPx": 0.00012200913083157324
+  }
+ ],
+ "gl": 0
+}

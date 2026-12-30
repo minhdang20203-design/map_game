@@ -1,0 +1,302 @@
+{
+ "callers": [
+  {
+   "id": "smith",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "baker",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.4142135623730951,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "angler",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.4422205101855954,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.456021977856103,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "west",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.4142135623730951,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "east",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.4142135623730951,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "reader",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "monk",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "farmer",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "guest",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.4142135623730951,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.5,
+     "talk": true
+    }
+   ]
+  },
+  {
+   "id": "supper",
+   "views": [
+    {
+     "turned": true,
+     "dist": 1.4748898263938233,
+     "talk": true
+    },
+    {
+     "turned": true,
+     "dist": 1.4782760229402352,
+     "talk": true
+    }
+   ]
+  }
+ ],
+ "periods": [
+  {
+   "mood": 0,
+   "dialMinute": 495,
+   "lit": 0,
+   "total": 45
+  },
+  {
+   "mood": 0.31,
+   "dialMinute": 669,
+   "lit": 11,
+   "total": 45
+  },
+  {
+   "mood": 0.62,
+   "dialMinute": 842,
+   "lit": 29,
+   "total": 45
+  },
+  {
+   "mood": 1,
+   "dialMinute": 1055,
+   "lit": 45,
+   "total": 45
+  },
+  {
+   "mood": 2,
+   "dialMinute": 1270,
+   "lit": 45,
+   "total": 45
+  }
+ ],
+ "hammer": [
+  4,
+  8
+ ],
+ "audio": {
+  "state": "running",
+  "muted": false,
+  "events": {
+   "hammer": 2,
+   "stone": 1,
+   "wood": 1,
+   "grass": 1,
+   "bird": 1,
+   "cricket": 1,
+   "bell": 1,
+   "greeting": 21
+  }
+ },
+ "surfaces": {
+  "wood": {
+   "x": 10.5,
+   "z": 10.5,
+   "dust": 0,
+   "steps": 1
+  },
+  "grass": {
+   "x": -7.5,
+   "z": 1.5,
+   "dust": 4,
+   "steps": 1
+  },
+  "stone": {
+   "x": 0,
+   "z": 3,
+   "dust": 4,
+   "steps": 1
+  }
+ },
+ "initial": {
+  "line": "",
+  "nearest": "baker",
+  "marker": true,
+  "touch": {
+   "x": 884.0652298482174,
+   "y": 609.7431208549824
+  },
+  "audio": {
+   "state": "locked",
+   "muted": false
+  },
+  "minute": 495,
+  "gl": 0
+ },
+ "greet": {
+  "speaker": "baker",
+  "line": "Cô bán bánhBánh mới ra lò đây!",
+  "nearest": "baker",
+  "marker": false,
+  "touch": {
+   "x": 884.0652298482174,
+   "y": 609.7431208549824
+  },
+  "audio": {
+   "state": "running",
+   "muted": false,
+   "events": {
+    "hammer": 0,
+    "stone": 0,
+    "wood": 0,
+    "grass": 0,
+    "bird": 0,
+    "cricket": 0,
+    "bell": 0,
+    "greeting": 1
+   }
+  },
+  "minute": 495,
+  "gl": 0
+ },
+ "tap": {
+  "speaker": "baker",
+  "line": "Cô bán bánhBánh mới ra lò đây!",
+  "nearest": "baker",
+  "marker": false,
+  "touch": {
+   "x": 884.0652298482174,
+   "y": 609.7431208549824
+  },
+  "audio": {
+   "state": "running",
+   "muted": false,
+   "events": {
+    "hammer": 0,
+    "stone": 0,
+    "wood": 0,
+    "grass": 0,
+    "bird": 0,
+    "cricket": 0,
+    "bell": 0,
+    "greeting": 2
+   }
+  },
+  "minute": 495,
+  "gl": 0
+ },
+ "restored": {
+  "line": "",
+  "marker": false,
+  "touch": null,
+  "audio": {
+   "state": "locked",
+   "muted": true
+  },
+  "minute": 495,
+  "gl": 0
+ },
+ "consoleErrors": [],
+ "pageErrors": [],
+ "logErrors": [],
+ "warnings": [],
+ "external": []
+}

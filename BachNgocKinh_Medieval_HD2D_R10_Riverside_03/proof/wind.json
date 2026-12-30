@@ -1,0 +1,17 @@
+{
+ "codec_name": "h264",
+ "width": 1600,
+ "height": 900,
+ "r_frame_rate": "30/1",
+ "duration": "12.000000",
+ "nb_frames": "360",
+ "side_data_list": [
+  {}
+ ],
+ "build": "ae702b702f572642ca759282309eb07e0b90b01021301f4592b76af46f0f3853",
+ "consoleErrors": [],
+ "pageErrors": [],
+ "logErrors": [],
+ "warnings": [],
+ "external": []
+}

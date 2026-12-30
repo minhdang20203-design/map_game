@@ -1,0 +1,163 @@
+{
+  "tiles": [
+    {
+      "file": "T_Roof_Terracotta.png",
+      "size": "128x128",
+      "kb": 19.1,
+      "seam_before_hv": [
+        3.1,
+        3.72
+      ],
+      "seam_after_hv": [
+        14.68,
+        3.32
+      ]
+    },
+    {
+      "file": "T_Roof_Slate.png",
+      "size": "128x128",
+      "kb": 16.1,
+      "seam_before_hv": [
+        4.72,
+        8.15
+      ],
+      "seam_after_hv": [
+        3.68,
+        7.37
+      ]
+    },
+    {
+      "file": "T_Wall_Stone.png",
+      "size": "128x128",
+      "kb": 13.7,
+      "seam_before_hv": [
+        7.62,
+        26.98
+      ],
+      "seam_after_hv": [
+        8.33,
+        2.19
+      ]
+    },
+    {
+      "file": "T_Wall_PlasterTimber.png",
+      "size": "128x128",
+      "kb": 10.4,
+      "seam_before_hv": [
+        3.78,
+        7.05
+      ],
+      "seam_after_hv": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "file": "T_Ground_Cobble.png",
+      "size": "256x256",
+      "kb": 65.1,
+      "seam_before_hv": [
+        3.71,
+        10.21
+      ],
+      "seam_after_hv": [
+        12.42,
+        1.93
+      ]
+    },
+    {
+      "file": "T_Ground_Meadow.png",
+      "size": "256x256",
+      "kb": 82.5,
+      "seam_before_hv": [
+        7.64,
+        9.66
+      ],
+      "seam_after_hv": [
+        11.05,
+        9.03
+      ]
+    },
+    {
+      "file": "T_Ground_Dirt.png",
+      "size": "128x128",
+      "kb": 16.7,
+      "seam_before_hv": [
+        1.96,
+        4.57
+      ],
+      "seam_after_hv": [
+        4.59,
+        4.35
+      ]
+    }
+  ],
+  "trees": [
+    {
+      "file": "S_Tree_Oak.png",
+      "size": "256x256",
+      "kb": 58.4,
+      "opaque_pct": 53.5,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_Tree_Autumn.png",
+      "size": "256x256",
+      "kb": 55.4,
+      "opaque_pct": 49.3,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_Tree_Pine.png",
+      "size": "200x256",
+      "kb": 43.0,
+      "opaque_pct": 37.4,
+      "key_leak_px": 0
+    }
+  ],
+  "grass": [
+    {
+      "file": "S_Grass_01_Tuft.png",
+      "size": "64x48",
+      "kb": 4.4,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_Grass_02_Daisy.png",
+      "size": "64x48",
+      "kb": 4.4,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_Grass_03_Buttercup.png",
+      "size": "64x48",
+      "kb": 4.3,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_Grass_04_FernBush.png",
+      "size": "64x48",
+      "kb": 4.7,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_Grass_05_Bluebell.png",
+      "size": "64x48",
+      "kb": 4.2,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_Grass_06_ApricotClover.png",
+      "size": "64x48",
+      "kb": 4.5,
+      "key_leak_px": 0
+    },
+    {
+      "file": "S_GrassFlower_Atlas.png",
+      "size": "192x96",
+      "kb": 26.0
+    }
+  ],
+  "total_pack_kb": 432.8,
+  "showcase": "../ART_PACK_QA_SHOWCASE.png"
+}

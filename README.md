@@ -3,7 +3,8 @@
 | Bản đồ | Phiên bản | Nội dung |
 | --- | --- | --- |
 | [M01 · Riverside Bắc – Nam](M01_Riverside/) | 04 · Blender | Cảnh gốc qua Git LFS, texture, 3 ảnh toàn cảnh và 30 góc chi tiết |
-| [Bạch Ngọc Kinh · Đền thờ](BachNgocKinh_Medieval_HD2D_R9/) | R9 · WebGL | Bản chơi ngoại tuyến, mã nguồn và kiểm thử |
+| [Bạch Ngọc Kinh · Đền thờ](BachNgocKinh_Medieval_HD2D_R10_Riverside_03/) | **R10.3 · Đã chốt** | Bản chơi ngoại tuyến, cây và cỏ theo Riverside 04, mã nguồn, ảnh và video |
+| [Bạch Ngọc Kinh · Đền thờ](BachNgocKinh_Medieval_HD2D_R9/) | R9 · Bản lưu | Bản chơi ngoại tuyến, mã nguồn và kiểm thử |
 
 ## M01 · Riverside
 
@@ -11,13 +12,23 @@
 
 [![Góc 03 · Cối xay và cầu đá](M01_Riverside/01_Bac_ThiTran/03_Mill.png)](M01_Riverside/)
 
-## Bạch Ngọc Kinh · Map đền thờ · R9
+## Bạch Ngọc Kinh · Đền thờ
+
+### R10.3 · Bản đã chốt
+
+[Thư mục R10.3](BachNgocKinh_Medieval_HD2D_R10_Riverside_03/) · [Tải bản chơi ngoại tuyến](https://github.com/minhdang20203-design/map_game/raw/refs/heads/main/BachNgocKinh_Medieval_HD2D_R10_Riverside_03/index.html) · [Video 12 giây](BachNgocKinh_Medieval_HD2D_R10_Riverside_03/proof/Gio_tren_tan_la.mp4) · [Báo cáo kiểm thử](BachNgocKinh_Medieval_HD2D_R10_Riverside_03/HANDOFF.md)
+
+Mở tệp `index.html` đã tải trong Chrome có WebGL 2. Các phím điều khiển giống R9.
+
+[![Tán cây bên bậc thang và cỏ ven đường ra bến, trước và sau khi nâng cấp](BachNgocKinh_Medieval_HD2D_R10_Riverside_03/proof/R10_3_TanCay_Co.png)](BachNgocKinh_Medieval_HD2D_R10_Riverside_03/)
+
+### R9 · Bản lưu
 
 [Mở thư mục dự án](BachNgocKinh_Medieval_HD2D_R9/) · [Xem kết quả kiểm thử và ảnh gốc](BachNgocKinh_Medieval_HD2D_R9/HANDOFF.md)
 
 ![Sân Giáo Đường, tán cây, cổng thành về đêm và bến câu cá](BachNgocKinh_Medieval_HD2D_R9/proof/R9_Cong_Va_Ben.jpg)
 
-### Chơi ngoại tuyến
+#### Chơi R9 ngoại tuyến
 
 Tải [index.html](BachNgocKinh_Medieval_HD2D_R9/index.html) bằng nút **Download raw file** trên GitHub, rồi mở tệp đã tải trong Chrome có WebGL 2. Tệp đã chứa mã game và tài sản cần để chơi.
 
@@ -31,7 +42,7 @@ Tải [index.html](BachNgocKinh_Medieval_HD2D_R9/index.html) bằng nút **Downl
 | Mở bản đồ | M |
 | Tham quan tự động | T |
 
-### Dựng lại từ mã nguồn
+#### Dựng lại R9 từ mã nguồn
 
 Chạy từ thư mục gốc của repo với Python 3.
 

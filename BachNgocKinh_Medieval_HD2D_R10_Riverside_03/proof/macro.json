@@ -1,0 +1,93 @@
+{
+ "cameras": {
+  "oak": [
+   3,
+   0,
+   {
+    "aim": [
+     -17.96,
+     6.75,
+     -3.72
+    ],
+    "distance": 11.5,
+    "pitch": 0.57,
+    "yaw": 0.39
+   },
+   null,
+   1.6
+  ],
+  "walk": [
+   7,
+   0,
+   {
+    "aim": [
+     9.86,
+     0.58,
+     8.16
+    ],
+    "distance": 9.74,
+    "pitch": 0.865,
+    "yaw": 0.63
+   },
+   null,
+   1.2
+  ],
+  "bank": [
+   7,
+   0,
+   {
+    "aim": [
+     6.91,
+     0.97,
+     8.48
+    ],
+    "distance": 8.7,
+    "pitch": 0.68,
+    "yaw": -0.27
+   },
+   null,
+   1.2
+  ],
+  "verge": [
+   3,
+   0,
+   {
+    "aim": [
+     -16.92,
+     4.34,
+     -11.15
+    ],
+    "distance": 9.6,
+    "pitch": 0.8,
+    "yaw": 0.62
+   },
+   null,
+   1.4
+  ],
+  "green": [
+   7,
+   0,
+   {
+    "aim": [
+     7.6,
+     1.36,
+     8.55
+    ],
+    "distance": 15.4,
+    "pitch": 0.67,
+    "yaw": -0.11
+   },
+   null,
+   1.76
+  ]
+ },
+ "sha256": {
+  "BachNgocKinh_Medieval_HD2D_R10_Riverside_02": "71dcb7bfd917e747d04bcada419979ad072fa287256408af3dee0acd0d9b4e05",
+  "BachNgocKinh_Medieval_HD2D_R10_Riverside_03": "ae702b702f572642ca759282309eb07e0b90b01021301f4592b76af46f0f3853"
+ },
+ "consoleErrors": [],
+ "pageErrors": [],
+ "logErrors": [],
+ "warnings": [],
+ "external": []
+}

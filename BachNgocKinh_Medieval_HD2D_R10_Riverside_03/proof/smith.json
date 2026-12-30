@@ -1,0 +1,217 @@
+{
+ "id": "smith",
+ "location": [
+  10,
+  -1.5,
+  0
+ ],
+ "radius": 0.35,
+ "fps": 6,
+ "atlas": [
+  1280,
+  1152
+ ],
+ "frames": [
+  {
+   "tick": 0,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 1,
+   "cell": 0,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 2,
+   "cell": 1,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 3,
+   "cell": 1,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 4,
+   "cell": 2,
+   "sparks": true,
+   "visible": 0.9889,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 5,
+   "cell": 3,
+   "sparks": true,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 6,
+   "cell": 0,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 7,
+   "cell": 1,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 8,
+   "cell": 2,
+   "sparks": true,
+   "visible": 0.9889,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 9,
+   "cell": 3,
+   "sparks": true,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 10,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 11,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 12,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 13,
+   "cell": 5,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 14,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 15,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 16,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  },
+  {
+   "tick": 17,
+   "cell": 4,
+   "sparks": false,
+   "visible": 1,
+   "footError": 9.367506770274758e-17
+  }
+ ],
+ "blocked": 16,
+ "anvilBlocked": true,
+ "approach": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  9,
+  15
+ ],
+ "strikes": [
+  4,
+  8
+ ],
+ "rest": [
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 5,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  },
+  {
+   "cell": 4,
+   "sparks": false
+  }
+ ],
+ "observer": [
+  8.75,
+  0.3103866990231674,
+  0
+ ],
+ "distance": 2.2,
+ "withoutActors": 837,
+ "withActors": 853,
+ "minimum": 0.9889,
+ "gl": 0
+}

@@ -1,0 +1,48 @@
+{
+ "first": {
+  "line": "",
+  "nearest": "baker",
+  "marker": true,
+  "touch": {
+   "x": 159.1325194468746,
+   "y": 512.4413412673456
+  },
+  "audio": {
+   "state": "locked",
+   "muted": false
+  },
+  "minute": 495,
+  "gl": 0
+ },
+ "result": {
+  "speaker": "baker",
+  "line": "Cô bán bánhBánh mới ra lò đây!",
+  "nearest": "baker",
+  "marker": false,
+  "touch": {
+   "x": 159.1325194468746,
+   "y": 512.4413412673456
+  },
+  "audio": {
+   "state": "running",
+   "muted": false,
+   "events": {
+    "hammer": 0,
+    "stone": 0,
+    "wood": 0,
+    "grass": 0,
+    "bird": 0,
+    "cricket": 0,
+    "bell": 0,
+    "greeting": 1
+   }
+  },
+  "minute": 495,
+  "gl": 0
+ },
+ "consoleErrors": [],
+ "pageErrors": [],
+ "logErrors": [],
+ "warnings": [],
+ "external": []
+}
