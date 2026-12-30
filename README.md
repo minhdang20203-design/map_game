@@ -1,5 +1,16 @@
 # map_game
 
+| Bản đồ | Phiên bản | Nội dung |
+| --- | --- | --- |
+| [M01 · Riverside Bắc – Nam](M01_Riverside/) | 04 · Blender | Cảnh gốc qua Git LFS, texture, 3 ảnh toàn cảnh và 30 góc chi tiết |
+| [Bạch Ngọc Kinh · Đền thờ](BachNgocKinh_Medieval_HD2D_R9/) | R9 · WebGL | Bản chơi ngoại tuyến, mã nguồn và kiểm thử |
+
+## M01 · Riverside
+
+[Toàn tuyến](M01_Riverside/00_ToanCanh/00_All.png) · [Thị trấn](M01_Riverside/01_Bac_ThiTran/) · [Thác và đèo đá](M01_Riverside/02_Bac_CaoNguyen/) · [Lối nối Bắc – Nam](M01_Riverside/03_Trung_LoiNoi/) · [Rừng và hồ sen](M01_Riverside/04_Nam_Rung/) · [Xóm chài và cửa biển](M01_Riverside/05_Nam_Bien/)
+
+[![Góc 03 · Cối xay và cầu đá](M01_Riverside/01_Bac_ThiTran/03_Mill.png)](M01_Riverside/)
+
 ## Bạch Ngọc Kinh · Map đền thờ · R9
 
 [Mở thư mục dự án](BachNgocKinh_Medieval_HD2D_R9/) · [Xem kết quả kiểm thử và ảnh gốc](BachNgocKinh_Medieval_HD2D_R9/HANDOFF.md)
