@@ -5,4 +5,4 @@
 *.mp4 binary
 *.glb binary
 **/index.html -text
-M01_Riverside/*.blend filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
