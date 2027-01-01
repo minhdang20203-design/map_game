@@ -58,7 +58,11 @@ if __name__=='__main__':
  dst=read(SRC/'placement.json')
  # Input hashes pin the imported layout. Later changes are reported separately.
  pin=read(SRC/'baseline.json')
- def same(p):return sha((D/p).read_bytes())==pin[p]
+ def same(p):
+  # Git checks text files out with platform-specific line endings.
+  raw=(D/p).read_bytes()
+  if p.endswith('.json'):raw=raw.replace(b'\r\n',b'\n')
+  return sha(raw)==pin[p]
  # Save trail for manual inspection. Whole-catalog count does not equal files used.
  out=dict(checked=checked,rgba_pixels=px,sources=len({c['file'] for c in catalog.values()}),
   library_entries=len(files),mismatches=errors,roles=dict(Counter(c['role'] for c in catalog.values())),

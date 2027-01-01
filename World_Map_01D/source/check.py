@@ -75,6 +75,10 @@ def audit():
    connectivity='4-neighbour 1m squares, any obstacle blocks a square',stairs=len(p['gates']),shelves=len(p['ridges']),waterfalls=len(p['falls']),bridges=len(p['bridges']),
    dry_samples=int(dry),wall_samples=int(cliffs),wall_percent=round(cliffs*100/dry,3),
    reserved=29,farm=12288,verified_tiles=540,bytes=total,identical_rebake='--bake' in sys.argv)
- if '--read-only' not in sys.argv:(PROOF/'check.json').write_text(json.dumps(report,indent=2),'utf8')
+ if '--read-only' in sys.argv:
+  report['identical_rebake']=None
+  print('Read-only check. No new bake. See proof/check.json for the last full build.')
+ else:
+  (PROOF/'check.json').write_text(json.dumps(report,indent=2),'utf8')
  print(report)
 if __name__=='__main__':audit()
