@@ -6,3 +6,4 @@
 *.glb binary
 **/index.html -text
 *.blend filter=lfs diff=lfs merge=lfs -text
+/Harvest-Town-Reference.zip filter=lfs diff=lfs merge=lfs -text
