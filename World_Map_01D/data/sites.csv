@@ -1,0 +1,37 @@
+﻿zone_id,zone,site,x_m,y_m,component
+1,Thị trấn,Quảng trường,569,260,mainland
+1,Thị trấn,Khu chợ,649,212,mainland
+1,Thị trấn,Hội mạo hiểm,548,217,mainland
+1,Thị trấn,Quán trọ,504,236,mainland
+1,Thị trấn,Lò rèn,649,314,mainland
+1,Thị trấn,Phố dân cư,558,315,mainland
+1,Thị trấn,Phố buôn,662,266,mainland
+2,Nông trại,Đất canh tác,308,244,mainland
+2,Nông trại,Sân nhà,409,205,mainland
+2,Nông trại,Guồng nước,435,224,mainland
+3,Đầm Tây,Rừng tối,59,43,mainland
+3,Đầm Tây,Đầm Tím,87,167,mainland
+3,Đầm Tây,Lối bãi lầy,160,219,mainland
+4,Đồng Cỏ Bình Minh,Bãi cỏ Tây,189,46,mainland
+4,Đồng Cỏ Bình Minh,Suối đầu nguồn,270,46,mainland
+4,Đồng Cỏ Bình Minh,Bãi chăn cừu,331,94,mainland
+4,Đồng Cỏ Bình Minh,Trại ngựa,336,123,mainland
+5,Làng Bắc,Làng Bắc,519,107,mainland
+5,Làng Bắc,Trại thợ săn,477,47,mainland
+5,Làng Bắc,Rừng sâu,586,32,mainland
+6,Rừng Đông,Trại gỗ cũ,697,79,mainland
+6,Rừng Đông,Chòi gác,624,135,mainland
+6,Rừng Đông,Bến sông,748,97,mainland
+7,Đền Thờ,Đền Thờ,811,196,mainland
+7,Đền Thờ,Xóm ven vịnh,886,104,mainland
+7,Đền Thờ,Phế tích,921,147,mainland
+7,Đền Thờ,Làng Đông,878,278,mainland
+7,Đền Thờ,Bãi đá,809,332,mainland
+8,Riverside,Cầu Nam,257,323,mainland
+8,Riverside,Cánh đồng lúa,468,401,mainland
+8,Riverside,Làng Riverside,464,490,mainland
+8,Riverside,Bãi cát,383,523,mainland
+8,Riverside,Cảng cá,480,556,mainland
+9,Đảo Tàn Tích,Vịnh Tây,172,407,island
+9,Đảo Tàn Tích,Đảo Tàn Tích,123,421,island
+9,Đảo Tàn Tích,Bến đảo,186,474,island

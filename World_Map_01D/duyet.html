@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miền Sông · Đối chiếu 01D</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff1d7;background:#0b2021;font:16px/1.48 "Segoe UI",sans-serif}
+main{width:min(1450px,95%);margin:0 auto;padding-bottom:72px}
+header,section,nav,figcaption{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{margin:28px 0 20px}h1,h2,p,figure{margin:0}h1{font-size:clamp(24px,2.7vw,42px);line-height:1.13;letter-spacing:-.8px}
+small,.number{color:#eac27f;font-size:12px;font-weight:650;letter-spacing:1.4px}
+h2{font-size:24px;letter-spacing:-.4px}h1+ p,p{font-size:15px;color:#bbcec5;margin-top:8px}a{color:#ffe0a8;font-weight:600;text-decoration:none}
+select,button,.pill{border:1px solid #506b60;border-radius:7px;font-family:inherit;cursor:pointer;padding:9px 15px;color:inherit;background:#1b3937;font-size:15px;font-weight:600}
+a:hover{text-decoration:underline}button:hover,.pill:hover{border-color:#f1d197;text-decoration:none}button.sel,.primary{background:#f6d698;color:#132925;border-color:#f6d698}
+nav{justify-content:flex-start;gap:7px;margin:10px 0}
+#frame{position:relative;width:100%;aspect-ratio:5/3;border-radius:12px;background:#14292a;overflow:hidden;isolation:isolate}
+#frame img{display:block;width:100%;position:absolute;left:0;top:0}#clip{position:absolute;inset:0;clip-path:inset(0 55% 0 0)}#line{position:absolute;height:100%;left:45%;width:2px;top:0;background:#ffda8c}
+#slide{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+#frame:focus-within{outline:2px solid #ffe09b}#frame:not(.split) :is(#clip,#line,#slide){display:none}
+#frame b{position:absolute;background:#112a2adc;border:1px solid #b6996a;border-radius:6px;top:10px;padding:4px 9px;font-size:13px}#before{left:10px}#after{right:10px}
+#frame:not(.split) b{display:none}#line:after{content:'↔';display:grid;place-items:center;color:#102625;font-weight:700;background:#ffe3a5;border-radius:30px;position:absolute;top:50%;left:50%;width:36px;height:36px;transform:translate(-50%,-50%)}
+section{margin:34px 0 15px;padding-top:18px;border-top:1px solid #37504c}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 15px}
+figure img{display:block;border-radius:9px;width:100%;aspect-ratio:1536/920;background:#112b2b}
+figure img:hover{outline:2px solid #eac27f}figcaption{margin-top:8px;gap:6px;font-size:15px}
+figcaption a{font-size:13px}.number{margin-right:8px}
+@media(max-width:940px){.grid{grid-template-columns:1fr 1fr}header{margin-top:16px}select,button,.pill{font-size:13px;padding:8px 10px}}@media(max-width:590px){.grid{grid-template-columns:1fr}#frame b{font-size:11px;top:5px;padding:3px 6px}p{font-size:13px}}
+</style>
+</head>
+<body><main>
+<header><div><small>WORLD MAP 01D　/　HARVEST · GIAI ĐOẠN 1</small><h1>Miền Sông</h1>
+<p>960 × 576 m　·　9 vùng　·　36 điểm　·　Lưới vuông 1 m</p></div>
+<a class="pill" href="nguon.html">Xem từng texture gốc ↗</a><a class="pill primary" href="index.html">Mở bản đồ tương tác ↗</a></header>
+<nav><button class="sel">Địa hình</button><button>So với ảnh mẫu</button><button>Đất dự kiến</button><button>Nền không nhãn</button><button>So với bản 1.1</button><button>Đúng góc ảnh 2</button><select id="focus" aria-label="Khu đối chiếu" style="margin-left:auto"><option>Toàn cảnh</option><option>Đồng Cỏ Bình Minh</option><option>Đầm Tây</option><option>Cửa sông và Đền Thờ</option><option>Vách đá bờ tây</option><option>Riverside</option><option>Đảo Tàn Tích</option><option>Thị trấn</option><option>Nông trại</option><option>Làng Bắc</option><option>Rừng Đông</option></select></nav>
+<div id="frame"><img id="view" src="proof/01D_9_vung.png" alt="Toàn cảnh địa hình"><div id="clip"><img id="guide" src="proof/01D_Bo_cuc_da_chot.png" alt="Phác thảo đã chốt"></div><b id="before">Phác thảo 01D</b><b id="after">Bản Harvest</b><div id="line"></div><input type="range" value="45" min="0" max="100" id="slide" aria-label="Tỉ lệ hiện bản phác thảo"></div>
+<section style="border:0;margin:0;padding:8px 0"><p id="caption">Toàn bộ địa hình và vật thể dùng ảnh từ kho Harvest. 29 lô đất chờ mẫu công trình.</p><a id="large" href="proof/01D_9_vung.png">Xem ảnh gốc ↗</a></section>
+<section><h2>Chín vùng</h2><p>Chọn ảnh để xem cỡ lớn, hoặc mở vùng tương ứng trên bản đồ.</p></section><div class="grid" id="zones"></div>
+<section><h2>Chi tiết địa hình</h2><p>Cầu, bến, vách, đường đi và ô canh tác</p></section><div class="grid" id="details"></div>
+</main>
+<script>
+const el=n=>document.getElementById(n);
+const captions=[el('caption').textContent,'Kéo vạch dọc để đối chiếu. Nhà chỉ có ở bản phác thảo.','Màu xanh đánh dấu 29 lô dự kiến. Viền vàng là lõi ruộng 128 × 96 m.','Ảnh toàn cảnh 3.840 × 2.304 px, không hiện tên vùng.','Kéo vạch dọc để xem thay đổi ở cùng tọa độ. Bản cũ bên trái, bản mới bên phải.','Kéo để so sánh đúng góc bờ tây. Bên trái là ảnh 2, bên phải dùng texture Harvest.'];
+const tabs=[...document.querySelectorAll('nav button')];
+tabs.forEach((button,n)=>button.onclick=()=>{
+ tabs.forEach(b=>b.classList.toggle('sel',button===b));
+ el('frame').classList.toggle('split',n===1||n>=4);
+ el('focus').disabled=n===5;
+ if(n===5){el('focus').selectedIndex=0;el('focus').onchange()}
+ el('frame').style.aspectRatio=(n===5?'1536/920':'5/3');
+ el('guide').src=n===5?'proof/01D_Goc_anh_2.png':n===4?'proof/01D_Truoc.webp':'proof/01D_Bo_cuc_da_chot.png';
+ el('before').textContent=n===5?'Ảnh 2':n===4?'Bản 1.1':'Phác thảo 01D';
+ el('caption').textContent=captions[n];
+ el('large').href=el('view').src=n===5?'proof/19_Vach_tay.png':'proof/01D_'+['9_vung','9_vung','Dat_du_kien','Toan_canh','Toan_canh'][n]+'.png'
+});
+const places=[[480,288,1],[266,83,3.4],[110,159,3.4],[792,240,2.35],[114,303,7.5],[463,468,2.7],[149,420,4],[574,235,3.5],[306,246,2.88],[510,90,3.9],[686,80,3.6]];
+el('focus').onchange=()=>{
+ const [cx,cy,f]=places[el('focus').selectedIndex];
+ for(const k of ['guide','view']){
+  const s=el(k).style;s.width=f*100+'%';
+  s.left=Math.min(0,Math.max(100-f*100,50-cx*f/9.6))+'%';
+  s.top=Math.min(0,Math.max(100-f*100,50-cy*f/5.76))+'%';
+ }
+};
+if(location.hash==='#vach')tabs[5].click();
+if(location.hash==='#sosanh')tabs[4].click();
+el('slide').oninput=e=>{el('clip').style.clipPath='inset(0 '+(100-e.target.value)+'% 0 0)';el('line').style.left=e.target.value+'%'};
+const files=['Thi_tran','Nong_trai','Dam_Tay','Dong_Co','Lang_Bac','Rung_Dong','Den_Tho','Riverside','Dao_Tan_Tich','Cau_go','Cau_da','Bac_thang','Ben_ca','Vach_den','Loi_ruong','Luoi_1m','Quang_truong','Suoi','Vach_tay','Cua_song','Bac_dong_co','Bac_cao','Hai_thac','Bo_dong'];
+const names=['Thị trấn','Nông trại','Đầm Tây','Đồng Cỏ Bình Minh','Làng Bắc','Rừng Đông','Đền Thờ','Riverside','Đảo Tàn Tích','Cầu gỗ qua suối','Đầu cầu đá phía đông','Bậc đá đồng cỏ','Bến cá Riverside','Vách và bậc Đền Thờ','Lõi ruộng 128 × 96 m','Ô vuông 32 × 32 px','Nền quảng trường','Thác dưới cầu','Vách phía tây','Cồn đá cửa sông','Lối qua thềm cỏ','Bậc ở đồng cao','Hai tầng thác','Bờ đá phía đông'];
+files.forEach((f,i)=>{
+ const num=String(i+1).padStart(2,'0'),src='proof/'+num+'_'+f+'.png';
+ const node=document.createElement('figure');
+ node.innerHTML='<a href="'+src+'"><img loading="lazy" src="'+src+'" alt="'+names[i]+'"></a><figcaption><strong><span class="number">'+num+'</span>'+names[i]+'</strong>'+(i<9?'<a href="index.html?vung='+(i+1)+'">Tới vùng ↗</a>':'<a href="'+src+'">Ảnh gốc ↗</a>')+'</figcaption>';
+ el(i<9?'zones':'details').append(node)
+})
+</script></body></html>

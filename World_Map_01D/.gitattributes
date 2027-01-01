@@ -1,0 +1,10 @@
+*.npz binary
+*.webp binary
+*.png binary
+*.plist -text
+*.json text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf

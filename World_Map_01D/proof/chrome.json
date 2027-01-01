@@ -1,0 +1,616 @@
+{
+ "world": {
+  "x": 480,
+  "y": 288,
+  "ppm": 2.6666666666666665,
+  "step": 8,
+  "zoom": 1,
+  "region": -1,
+  "site": -1,
+  "count": 9,
+  "missing": [],
+  "width": 2560,
+  "height": 1536,
+  "grid": [
+   3,
+   3
+  ],
+  "state": {
+   "names": true,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "01_Thi_tran": {
+  "x": 578,
+  "y": 245,
+  "ppm": 6.400000000000001,
+  "step": 8,
+  "zoom": 4.006956521739131,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   6,
+   6
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "02_Nong_trai": {
+  "x": 336,
+  "y": 244,
+  "ppm": 6.25,
+  "step": 8,
+  "zoom": 3.913043478260869,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   6,
+   6
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "03_Dam_Tay": {
+  "x": 121.90476190476191,
+  "y": 167,
+  "ppm": 6.3,
+  "step": 8,
+  "zoom": 3.944347826086956,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   6,
+   6
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "04_Dong_Co": {
+  "x": 264,
+  "y": 88.46153846153845,
+  "ppm": 5.2,
+  "step": 8,
+  "zoom": 3.2556521739130435,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   5,
+   5
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "05_Lang_Bac": {
+  "x": 515,
+  "y": 96,
+  "ppm": 9,
+  "step": 1,
+  "zoom": 5.634782608695652,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   9,
+   9
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "06_Rung_Dong": {
+  "x": 689,
+  "y": 87,
+  "ppm": 6.2,
+  "step": 8,
+  "zoom": 3.8817391304347826,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   6,
+   6
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "07_Den_Tho": {
+  "x": 811,
+  "y": 200,
+  "ppm": 7.5,
+  "step": 8,
+  "zoom": 4.695652173913043,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   7,
+   8
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "08_Riverside": {
+  "x": 458,
+  "y": 466.4761904761905,
+  "ppm": 4.2,
+  "step": 8,
+  "zoom": 2.6295652173913044,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   5,
+   4
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "09_Dao_Tan_Tich": {
+  "x": 145,
+  "y": 423,
+  "ppm": 6.1,
+  "step": 8,
+  "zoom": 3.819130434782608,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   6,
+   6
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "10_Cau_go": {
+  "x": 225,
+  "y": 109,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "11_Cau_da": {
+  "x": 698,
+  "y": 246,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "12_Bac_thang": {
+  "x": 308,
+  "y": 110,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "13_Ben_ca": {
+  "x": 460,
+  "y": 536,
+  "ppm": 19,
+  "step": 1,
+  "zoom": 11.895652173913042,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   19,
+   19
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "14_Vach_den": {
+  "x": 811,
+  "y": 204,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "15_Loi_ruong": {
+  "x": 299,
+  "y": 247,
+  "ppm": 8.2,
+  "step": 8,
+  "zoom": 5.13391304347826,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   8,
+   8
+  ],
+  "state": {
+   "names": false,
+   "plots": true,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "16_Luoi_1m": {
+  "x": 365,
+  "y": 220,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": true,
+   "grid": true,
+   "trees": true
+  }
+ },
+ "17_Quang_truong": {
+  "x": 569,
+  "y": 244,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "18_Suoi": {
+  "x": 276,
+  "y": 55,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "19_Vach_tay": {
+  "x": 114,
+  "y": 303,
+  "ppm": 12,
+  "step": 1,
+  "zoom": 7.513043478260869,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   12,
+   12
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "20_Cua_song": {
+  "x": 771,
+  "y": 256,
+  "ppm": 7.2,
+  "step": 8,
+  "zoom": 4.507826086956522,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   7,
+   7
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "21_Bac_dong_co": {
+  "x": 198,
+  "y": 93,
+  "ppm": 9,
+  "step": 1,
+  "zoom": 5.634782608695652,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   9,
+   9
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "22_Bac_cao": {
+  "x": 190,
+  "y": 60,
+  "ppm": 32,
+  "step": 1,
+  "zoom": 20.03478260869565,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   32,
+   32
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "23_Hai_thac": {
+  "x": 261,
+  "y": 38.333333333333336,
+  "ppm": 12,
+  "step": 1,
+  "zoom": 7.513043478260869,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   12,
+   12
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "24_Bo_dong": {
+  "x": 844,
+  "y": 309,
+  "ppm": 10,
+  "step": 1,
+  "zoom": 6.260869565217391,
+  "region": -1,
+  "site": -1,
+  "count": 0,
+  "missing": [],
+  "width": 1536,
+  "height": 920,
+  "grid": [
+   10,
+   10
+  ],
+  "state": {
+   "names": false,
+   "plots": false,
+   "grid": false,
+   "trees": true
+  }
+ },
+ "sources": [
+  107,
+  3
+ ],
+ "events": {
+  "consoleErrors": [],
+  "pageErrors": [],
+  "logErrors": [],
+  "warnings": [],
+  "external": []
+ },
+ "sitesTested": 36,
+ "gallery": [
+  26,
+  9,
+  6
+ ],
+ "viewports": [
+  [
+   390,
+   844
+  ],
+  [
+   768,
+   1024
+  ],
+  [
+   1024,
+   576
+  ],
+  [
+   360,
+   760
+  ]
+ ],
+ "native": [
+  32,
+  32
+ ]
+}

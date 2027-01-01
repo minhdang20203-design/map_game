@@ -1,0 +1,274 @@
+{
+ "shelves": 24,
+ "cascades": 2,
+ "size": [
+  960,
+  576
+ ],
+ "tiles": 552960,
+ "sample_step": 0.25,
+ "bridgeLandings": 6,
+ "stairs": 13,
+ "lots": 29,
+ "field_free": 12288,
+ "points": [
+  [
+   "Thị trấn",
+   "Quảng trường",
+   569,
+   260,
+   "mainland"
+  ],
+  [
+   "Thị trấn",
+   "Khu chợ",
+   649,
+   212,
+   "mainland"
+  ],
+  [
+   "Thị trấn",
+   "Hội mạo hiểm",
+   548,
+   217,
+   "mainland"
+  ],
+  [
+   "Thị trấn",
+   "Quán trọ",
+   504,
+   236,
+   "mainland"
+  ],
+  [
+   "Thị trấn",
+   "Lò rèn",
+   649,
+   314,
+   "mainland"
+  ],
+  [
+   "Thị trấn",
+   "Phố dân cư",
+   558,
+   315,
+   "mainland"
+  ],
+  [
+   "Thị trấn",
+   "Phố buôn",
+   662,
+   266,
+   "mainland"
+  ],
+  [
+   "Nông trại",
+   "Đất canh tác",
+   308,
+   244,
+   "mainland"
+  ],
+  [
+   "Nông trại",
+   "Sân nhà",
+   409,
+   205,
+   "mainland"
+  ],
+  [
+   "Nông trại",
+   "Guồng nước",
+   435,
+   224,
+   "mainland"
+  ],
+  [
+   "Đầm Tây",
+   "Rừng tối",
+   59,
+   43,
+   "mainland"
+  ],
+  [
+   "Đầm Tây",
+   "Đầm Tím",
+   87,
+   167,
+   "mainland"
+  ],
+  [
+   "Đầm Tây",
+   "Lối bãi lầy",
+   160,
+   219,
+   "mainland"
+  ],
+  [
+   "Đồng Cỏ Bình Minh",
+   "Bãi cỏ Tây",
+   189,
+   46,
+   "mainland"
+  ],
+  [
+   "Đồng Cỏ Bình Minh",
+   "Suối đầu nguồn",
+   270,
+   46,
+   "mainland"
+  ],
+  [
+   "Đồng Cỏ Bình Minh",
+   "Bãi chăn cừu",
+   331,
+   94,
+   "mainland"
+  ],
+  [
+   "Đồng Cỏ Bình Minh",
+   "Trại ngựa",
+   336,
+   123,
+   "mainland"
+  ],
+  [
+   "Làng Bắc",
+   "Làng Bắc",
+   519,
+   107,
+   "mainland"
+  ],
+  [
+   "Làng Bắc",
+   "Trại thợ săn",
+   477,
+   47,
+   "mainland"
+  ],
+  [
+   "Làng Bắc",
+   "Rừng sâu",
+   586,
+   32,
+   "mainland"
+  ],
+  [
+   "Rừng Đông",
+   "Trại gỗ cũ",
+   697,
+   79,
+   "mainland"
+  ],
+  [
+   "Rừng Đông",
+   "Chòi gác",
+   624,
+   135,
+   "mainland"
+  ],
+  [
+   "Rừng Đông",
+   "Bến sông",
+   748,
+   97,
+   "mainland"
+  ],
+  [
+   "Đền Thờ",
+   "Đền Thờ",
+   811,
+   196,
+   "mainland"
+  ],
+  [
+   "Đền Thờ",
+   "Xóm ven vịnh",
+   886,
+   104,
+   "mainland"
+  ],
+  [
+   "Đền Thờ",
+   "Phế tích",
+   921,
+   147,
+   "mainland"
+  ],
+  [
+   "Đền Thờ",
+   "Làng Đông",
+   878,
+   278,
+   "mainland"
+  ],
+  [
+   "Đền Thờ",
+   "Bãi đá",
+   809,
+   332,
+   "mainland"
+  ],
+  [
+   "Riverside",
+   "Cầu Nam",
+   257,
+   323,
+   "mainland"
+  ],
+  [
+   "Riverside",
+   "Cánh đồng lúa",
+   468,
+   401,
+   "mainland"
+  ],
+  [
+   "Riverside",
+   "Làng Riverside",
+   464,
+   490,
+   "mainland"
+  ],
+  [
+   "Riverside",
+   "Bãi cát",
+   383,
+   523,
+   "mainland"
+  ],
+  [
+   "Riverside",
+   "Cảng cá",
+   480,
+   556,
+   "mainland"
+  ],
+  [
+   "Đảo Tàn Tích",
+   "Vịnh Tây",
+   172,
+   407,
+   "island"
+  ],
+  [
+   "Đảo Tàn Tích",
+   "Đảo Tàn Tích",
+   123,
+   421,
+   "island"
+  ],
+  [
+   "Đảo Tàn Tích",
+   "Bến đảo",
+   186,
+   474,
+   "island"
+  ]
+ ],
+ "counts": {
+  "0": 30167,
+  "1": 4142,
+  "2": 645,
+  "3": 335
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "checked": 107,
+ "rgba_pixels": 1195528,
+ "sources": 69,
+ "library_entries": 5046,
+ "mismatches": [],
+ "roles": {
+  "Cây và chi tiết mặt đất": 26,
+  "Vật thể trên nước": 7,
+  "Cây, đá và tiểu cảnh": 29,
+  "Cỏ và đất": 6,
+  "Bãi cát và biển": 4,
+  "Sông và đầm": 8,
+  "Vách đá": 10,
+  "Cầu thang A11": 3,
+  "Đường đá và quảng trường": 4,
+  "Cầu và cầu tàu": 3,
+  "Mặt nước và mép bờ": 4,
+  "Cầu đá": 1,
+  "Cầu gỗ": 1,
+  "Cầu tàu": 1
+ },
+ "object_positions": 35289,
+ "tree_positions": 4142,
+ "original_terrain_and_navigation": true,
+ "original_layout": true,
+ "original_placement": true,
+ "source_path": "source/library/assets.json",
+ "manifest": "source/harvest.json"
+}

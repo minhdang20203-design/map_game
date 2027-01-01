@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Miền Sông • 01D / Harvest</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--sand:#fbe5b4;--muted:#acc0b6;--line:#3c5551;--ink:#0f2222;--panel:#142d2d}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;color:#f9eed5;background:var(--ink);overscroll-behavior:none}
+main{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 20px}
+header{border-bottom:1px solid var(--line);background:linear-gradient(100deg,#193532,#0f2425)}
+section,nav,.tool,.logo,.options{display:flex;align-items:center;gap:8px}
+.logo{gap:12px;flex-shrink:0}
+svg{width:38px;height:42px;fill:none;stroke:#eac17a;stroke-width:1.4}
+h1{font:600 23px/1.16 "Segoe UI",sans-serif;color:var(--sand);margin:1px 0}
+small{color:#e5bc74;font-size:10px;letter-spacing:1.7px;font-weight:600}
+button,select{font:500 14px "Segoe UI",system-ui,sans-serif;color:#f6f3da;background:#1c3836;border:1px solid #49645b;border-radius:7px;padding:8px 12px;cursor:pointer;line-height:21px;white-space:nowrap;min-height:39px}
+option,optgroup{background:#132e2c;color:#f7e6c2}
+button:hover,select:hover{border-color:#eac17a;background:#2d4941}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid #ffda8a;outline-offset:-2px}
+button[aria-pressed=true]{border-color:#d7b071;background:#f2d59e;color:#1b312a}
+button[aria-pressed=true] kbd{color:#4c4431;border-color:#a08a60}
+kbd{font:11px Segoe UI,sans-serif;border:1px solid #526e63;border-radius:4px;padding:0 3px;margin-left:7px;color:#b8cec4}
+#viewport{position:relative;min-height:0;flex:1;display:block;background:radial-gradient(ellipse at 50% 30%,#235267,#0a222b)}
+canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#wait{position:absolute;bottom:12px;left:12px;border-radius:6px;background:#102b2bdf;font-size:13px;padding:8px 12px;pointer-events:none}
+#wait[hidden]{display:none}
+footer{border-top:1px solid var(--line);font-size:13px;padding:10px 19px;flex-wrap:wrap;color:var(--muted)}
+strong{font-weight:600;color:var(--sand)}
+#pos,#zoom,#status{font-variant-numeric:tabular-nums}
+.tool{gap:4px}
+.tool button{padding:5px 11px;min-height:34px}
+#zoom{padding:4px 2px;width:83px;text-align:center;font-size:13px}
+#out,#in{font-size:19px;min-width:35px}
+#zone{max-width:220px}
+#site{max-width:210px}
+body.sheet header,body.sheet footer,body.sheet #wait{display:none}
+@media(max-width:1170px){kbd,svg{display:none}header{padding:10px 12px;gap:6px}button,select{padding:7px 9px;font-size:13px}.options,nav{gap:5px}}
+@media(max-width:920px){header{flex-wrap:wrap}.logo{flex:1}.options{width:100%}.options button{flex:1}footer{gap:6px;padding:7px 10px}#tip{display:none}h1{font-size:19px}}
+@media(max-width:620px){header{gap:7px;padding:8px}.logo{justify-content:space-between;flex-basis:100%}.logo>div{width:100%;display:flex;align-items:center;justify-content:space-between}.logo h1{order:-1}nav{width:100%}nav select{width:50%;max-width:unset!important}#status{display:none}button,select{font-size:12px;min-height:35px;padding:6px}.options button{padding:5px 3px}footer{font-size:11px}#zoom{width:68px;font-size:11px}#pos{max-width:42%}}
+@media(min-width:921px) and (max-width:1270px){#tip{display:none}}@media(max-height:510px){.logo{display:none}header{flex-wrap:nowrap}nav,.options{width:auto;flex:1}nav select{width:44%}#status,#tip{display:none}header,footer{padding:4px 8px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="logo"><svg viewBox="0 0 40 44" aria-hidden="true"><circle cx="20" cy="22" r="15.5"/><path d="M20 1L24 18L39 22L24 26L20 43L16 26L1 22L16 18Z"/><path fill="#eac17a" d="M20 1V22L16 18Z M20 22L24 26L20 43Z"/><circle cx="20" cy="22" r="2.2" fill="#142d2d"/></svg><div><small>01D · HARVEST</small><h1>Miền Sông</h1></div></div>
+<nav aria-label="Đi tới khu vực"><select id="zone" aria-label="Vùng"><option value="-1">Toàn cảnh · 9 vùng</option></select><select id="site" aria-label="Điểm đến"></select></nav>
+<div class="options">
+<button id="names" aria-pressed="true">Tên vùng<kbd>N</kbd></button>
+<button id="plots" aria-pressed="false">Lô đất<kbd>P</kbd></button>
+<button id="trees" aria-pressed="true">Cây & đá<kbd>V</kbd></button>
+<button id="grid" aria-pressed="false">Lưới<kbd>G</kbd></button>
+</div>
+</header>
+<div id="viewport"><canvas id="map" tabindex="0" aria-label="Địa hình 01D. Kéo hoặc dùng mũi tên để di chuyển, lăn để phóng to."></canvas><div id="wait">Đang mở bản đồ…</div></div>
+<footer>
+<div><strong id="status">960 × 576 m</strong> <span id="pos"></span></div>
+<span id="tip">Kéo để xem · Lăn để thu phóng · Chọn nhãn để tới vùng</span>
+<div class="tool"><button id="home">Toàn cảnh</button><button id="out" aria-label="Thu nhỏ">−</button><button id="zoom" title="Đặt tỉ lệ gốc 32 px/m" aria-label="Đặt tỉ lệ gốc 32 px/m"></button><button id="in" aria-label="Phóng to">+</button></div>
+</footer>
+</main>
+<script src="data/world.js"></script><script src="atlas.js"></script>
+</body>
+</html>
